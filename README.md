@@ -149,3 +149,9 @@ Upload the firmware again after every change to `secrets.h`. If the board stays 
 - Never commit `include/secrets.h` or share compiled firmware files. The firmware contains your Wi-Fi name and passwords.
 - The OTA password stops others from updating the board, but the firmware is sent unencrypted. Only update over a network you trust.
 - Verbose OTA uploads (`-v`) print the OTA password.
+
+## License
+
+This project is free to use, change and share under the [MIT License](LICENSE).
+
+The Wi-Fi icons in `src/main/wifi_icon.h` are from Google's [Material Symbols](https://github.com/google/material-design-icons), licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
