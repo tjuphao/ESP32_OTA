@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(~/.platformio/penv/Scripts/pio.exe run -e esp32dev -e esp32dev_ota)",
+      "Bash(~/.platformio/penv/Scripts/pio.exe run -e esp32dev)",
+      "Bash(~/.platformio/penv/Scripts/pio.exe run -e esp32dev_ota)",
+      "Bash(~/.platformio/penv/Scripts/pio.exe device list)"
+    ],
+    "deny": [
+      "Read(/include/secrets.h)"
+    ]
+  }
+}
