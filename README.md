@@ -2,12 +2,14 @@
 
 A small PlatformIO project for updating an ESP32 over Wi-Fi (OTA, over the air) and following the update on a KMR-1.8 SPI TFT display (ST7735, 128×160). It runs on an ACEBOTT ESP32 Max V3.0 controller board (QA019).
 
-| 1. Original program | 2. Updating over Wi-Fi | 3. Final result |
+| <a id="original-program"></a>1. Original program | 2. Updating over Wi-Fi | 3. Final result |
 |:---:|:---:|:---:|
 | ![Display showing Hello World, a green Wi-Fi icon and the IP address](documents/HelloWorld.png) | ![Display showing Hello World with a progress bar and the text Updating](documents/HelloWorldOTA.png) | ![Display showing Hello OTA, a green Wi-Fi icon and the IP address](documents/HelloOTA.png) |
 | Uploaded over USB | The new firmware arrives over the air | The board restarts with the new firmware |
 
 ## Features
+
+For an example of the display, see the photo [1. Original program](#original-program).
 
 - Password-protected firmware updates over Wi-Fi, with a progress bar on the display
 - Wi-Fi icon: green when connected, red and crossed out when not
