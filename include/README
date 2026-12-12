@@ -1,37 +1,28 @@
+This folder holds the Wi-Fi details and passwords for the project.
 
-This directory is intended for project header files.
+  secrets.example.h   Template with default values. This file is on GitHub.
+  secrets.h           Your real values. You create this file yourself.
+                      Git ignores it, so it never goes to GitHub.
 
-A header file is a file containing C declarations and macro definitions
-to be shared between several project source files. You request the use of a
-header file in your project source file (C, C++, etc) located in `src` folder
-by including it, with the C preprocessing directive `#include'.
+Setup
+-----
 
-```src/main.c
+1. Copy secrets.example.h to secrets.h in this folder.
 
-#include "header.h"
+2. Fill in your own values in secrets.h:
 
-int main (void)
-{
- ...
-}
-```
+     WIFI_SSID       Name of your Wi-Fi network. It must be a 2.4 GHz network,
+                     because the ESP32 does not support 5 GHz.
+     WIFI_PASSWORD   Password of your Wi-Fi network.
+     OTA_PASSWORD    Any password you choose. It protects updates over Wi-Fi.
+                     Avoid quotes and backslashes.
 
-Including a header file produces the same results as copying the header file
-into each source file that needs it. Such copying would be time-consuming
-and error-prone. With a header file, the related declarations appear
-in only one place. If they need to be changed, they can be changed in one
-place, and programs that include the header file will automatically use the
-new version when next recompiled. The header file eliminates the labor of
-finding and changing all the copies as well as the risk that a failure to
-find one copy will result in inconsistencies within a program.
+3. Upload the firmware over USB.
 
-In C, the convention is to give header files names that end with `.h'.
+Upload again after every change to secrets.h. If you change OTA_PASSWORD, that
+upload must go over USB, because the board still expects the old password.
 
-Read more about using header files in official GCC documentation:
+Keep your real values out of secrets.example.h, and do not share compiled
+firmware files: they contain the values from secrets.h.
 
-* Include Syntax
-* Include Operation
-* Once-Only Headers
-* Computed Includes
-
-https://gcc.gnu.org/onlinedocs/cpp/Header-Files.html
+Other header files are next to the code that uses them, in src/main and src/ota.
